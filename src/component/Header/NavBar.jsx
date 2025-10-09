@@ -31,7 +31,7 @@ const NavBar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <a className="btn bg-[#9F62F2] text-white"><IoLogoGithub />Contribute</a>
+                <a href='https://github.com/Istheaksayem' className="btn bg-[#9F62F2] text-white"><IoLogoGithub />Contribute</a>
             </div>
         </div>
     );

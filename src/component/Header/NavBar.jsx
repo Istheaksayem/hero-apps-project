@@ -3,11 +3,11 @@ import { IoLogoGithub } from "react-icons/io";
 import { NavLink, useNavigate } from 'react-router';
 
 const NavBar = () => {
-    const navigate =useNavigate();
+    const navigate = useNavigate();
     const links = <>
-       <NavLink to="/"> <li className='m-2 text-[#632EE3]'>Home</li></NavLink>
+        <NavLink to="/"> <li className='m-2 text-[#632EE3]'>Home</li></NavLink>
         <NavLink to="/allApps"><li className='m-2'>Apps</li></NavLink>
-        <li className='m-2'>Installation</li>
+        <NavLink to="/my-Installation"><li className='m-2'>Installation</li></NavLink>
     </>
 
     return (
@@ -20,13 +20,13 @@ const NavBar = () => {
                     <ul
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                       {links}
+                        {links}
                     </ul>
                 </div>
-               <button className='btn btn-ghost text-xl text-blue-400 flex items-center gap-2' onClick={()=>navigate("/")}>
-                 <img src="/logo-D9NHcesw 1.png" alt="" />
-                 HERO.IO
-               </button>
+                <button className='btn btn-ghost text-xl text-blue-400 flex items-center gap-2' onClick={() => navigate("/")}>
+                    <img src="/logo-D9NHcesw 1.png" alt="" />
+                    HERO.IO
+                </button>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">

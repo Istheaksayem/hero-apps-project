@@ -9,6 +9,7 @@ import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../pages/Home/Home';
 import AllApps from '../pages/AllApps/AllApps';
 import AppDetails from '../pages/AppDetails/AppDetails';
+import MyInstallation from '../pages/MyInstallation/MyInstallation';
 
 export const router = createBrowserRouter([
     {
@@ -28,7 +29,12 @@ export const router = createBrowserRouter([
             {
                 path:"/app/:id",
                 Component:AppDetails,
+            },
+            {
+                path:"/my-Installation",
+                Component:MyInstallation
             }
+          
           
         ]
     },

@@ -44,10 +44,13 @@ const TopApps = () => {
                         </div>
                     </div>
                 ))}
-                <button onClick={() => navigate("/all-apps")} className='text-white bg-[#632EE3] px-4 py-2 rounded-lg hover:bg-[#4f22b8] transition-all text-center'>
+
+
+            </div>
+            <div className='flex justify-center mt-5 mb-2'>
+                <button onClick={() => navigate("/allApps")} className='text-white bg-[#632EE3] px-4 py-2 rounded-lg hover:bg-[#4f22b8] transition-all '>
                     Show All
                 </button>
-
             </div>
         </div>
     );

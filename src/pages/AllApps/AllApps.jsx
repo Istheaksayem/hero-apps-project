@@ -21,8 +21,8 @@ const AllApps = () => {
         <div className="max-w-6xl mx-auto px-4 py-12">
             {/* Title Section */}
             <div className="text-center mb-10">
-                <h2 className="text-4xl font-bold text-gray-800 mb-2">All Apps</h2>
-                <p className="text-gray-500">Explore all the amazing apps in one place</p>
+                <h2 className="text-4xl font-bold text-gray-800 mb-2">Our All Applications</h2>
+                <p className="text-gray-500">Explore All Apps on the Market developed by us. We code for Millions</p>
             </div>
 
             {/* scarch input  */}

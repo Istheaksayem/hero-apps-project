@@ -7,6 +7,7 @@ import {
 import Root from '../pages/Root/Root';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../pages/Home/Home';
+import AllApps from '../pages/AllApps/AllApps';
 
 export const router = createBrowserRouter([
     {
@@ -18,7 +19,12 @@ export const router = createBrowserRouter([
                 index:true,
                 path:"/",
                 Component:Home,
+            },
+            {
+                path:"/allApps",
+                Component:AllApps
             }
+          
         ]
     },
 ]);
